@@ -34,7 +34,7 @@ pawfect-grooming/
 3. Open `index.html` in your browser.
 
 👨‍💻 Author
-Kavin Kumar
+Kavin Kumar S
 
 📄 License
 This project is created for learning and portfolio purposes.
