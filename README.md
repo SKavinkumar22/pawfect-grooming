@@ -1,40 +1,34 @@
-🐾 Pawfect Grooming
+## 📂 Project Structure
 
-A modern, responsive pet grooming website designed to make pet care and appointment booking simple and convenient.
+The project is organized into the following files:
 
-🌐 Live Website
-https://skavinkumar22.github.io/pawfect-grooming/
-
-✨ Features
-- Responsive design for desktop and mobile devices
-- Pet grooming services showcase
-- Automatically scrolling pet gallery
-- Customer testimonials section
-- Appointment booking form
-- Contact information and business hours
-
-🛠️ Technologies Used
-- HTML5
-- CSS3
-- JavaScript
-- Bootstrap 5
-
-📂 Project Structure
 ```text
 pawfect-grooming/
-├── index.html
-├── style.css
-├── script.js
-└── README.md
+│
+├── index.html    # Main website structure and content
+├── style.css     # Custom styling, layout and responsive design
+├── script.js     # Interactive functionality and form validation
+└── README.md     # Project documentation
 ```
 
-🚀 How to Run Locally
-1. Clone this repository.
-2. Open the project folder in VS Code.
-3. Open `index.html` in your browser.
+### 💻 Source Code Overview
 
-👨‍💻 Author
-Kavin Kumar S
+**1. index.html**
+- Defines the overall website structure.
+- Contains navigation, hero, about, services, gallery, reviews and contact sections.
+- Integrates Bootstrap 5 components.
 
-📄 License
+**2. style.css**
+- Contains custom website styling.
+- Defines colors, typography, spacing and layouts.
+- Implements responsive design and automatic gallery scrolling animations.
+
+**3. script.js**
+- Handles interactive website functionality.
+- Performs appointment form validation.
+- Displays booking confirmation messages.
+- Handles mobile navigation interactions.
+
+**4. README.md**
+- Provides project information, features, technologies used and setup instructions.
 This project is created for learning and portfolio purposes.
